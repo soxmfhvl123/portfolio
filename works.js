@@ -8,6 +8,16 @@
 
 window.FLUXUS_WORKS = [
   {
+    project: "Sleep Factory",
+    client: "Self-initiated",
+    type: "AI Film",
+    year: "2026",
+    tags: ["MOTION"],
+    media: [
+      "video:resume/img/OTHERPROJECTS/SLEEP FACTORY/sleep-factory_opt.mp4"
+    ]
+  },
+  {
     project: "Global Design Leadership Association",
     client: "CLAB",
     type: "Web Design",
