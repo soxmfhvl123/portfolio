@@ -3,12 +3,14 @@
 // are relative to the site root; prefix a path with 'video:' for an mp4.
 // Prefix 'light:' for dark artwork on a transparent background (shown on a light tile), 'bleed:' for full column width.
 // `tags`: any of WEB, BRANDING, FURNITURE, 3D, PRINTS, MOTION, INTERACTION (drives the category filter).
+// `hidden: true` keeps an entry here but leaves it off the site.
 // Leave `year` empty ('') to show the type on its own. Leave out `client` to drop the Client row. Optional `link` adds a Website row; `mediaLink: true` makes the media open that link.
 // Optional `preview: N` shows only the first N media inline (the rest via "View all").
 
 window.FLUXUS_WORKS = [
   {
     project: "Sleep Factory",
+    hidden: true,
     client: "Self-initiated",
     type: "AI Film",
     year: "2026",
@@ -40,6 +42,7 @@ window.FLUXUS_WORKS = [
   },
   {
     project: "FVC Records",
+    hidden: true,
     client: "CHUGO.inc",
     type: "Brand Identity + Website",
     year: "",
@@ -932,3 +935,4 @@ window.FLUXUS_WORKS = [
     ]
   }
 ];
+window.FLUXUS_WORKS = window.FLUXUS_WORKS.filter(function (w) { return !w.hidden; });
