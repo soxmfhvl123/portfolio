@@ -10,13 +10,15 @@ pieces that react to it. Page <video>s are stepped frame by frame too.
 Writes OUT_DIR/00000.jpg ...; encode with ffmpeg, e.g.
   ffmpeg -framerate 60 -i OUT_DIR/%05d.jpg -vf scale=1440:-2:flags=lanczos -c:v libx264
          -preset veryslow -crf 26 -pix_fmt yuv420p -movflags +faststart name_opt.mp4
+Phone view: set REC_W=390 REC_H=844 REC_MOBILE=1 REC_DPR=2 in the environment.
 Needs: Chrome, py -3.11 with websocket-client.
 """
 import base64, json, math, os, shutil, subprocess, sys, tempfile, time, urllib.request
 import websocket
 
 CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
-W, H, FPS, PORT = 1920, 1080, 60, 9650
+W, H, FPS, PORT = int(os.environ.get('REC_W', 1920)), int(os.environ.get('REC_H', 1080)), 60, 9650
+MOBILE, DPR = os.environ.get('REC_MOBILE') == '1', float(os.environ.get('REC_DPR', 1))  # phone view: REC_W=390 REC_H=844 REC_MOBILE=1 REC_DPR=2
 HERE = os.path.dirname(os.path.abspath(__file__))
 CLOCK = open(os.path.join(HERE, 'clock.js'), encoding='utf8').read()
 
@@ -64,7 +66,8 @@ def main():
     proc, prof, c = launch()
     idx = 0
     try:
-        c.call('Emulation.setDeviceMetricsOverride', width=W, height=H, deviceScaleFactor=1, mobile=False)
+        c.call('Emulation.setDeviceMetricsOverride', width=W, height=H, deviceScaleFactor=DPR, mobile=MOBILE)
+        if MOBILE: c.call('Emulation.setTouchEmulationEnabled', enabled=True)
         c.call('Page.enable')
         c.call('Page.addScriptToEvaluateOnNewDocument', source=CLOCK)
         for seg in segs:

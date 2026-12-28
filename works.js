@@ -9,6 +9,24 @@
 
 window.FLUXUS_WORKS = [
   {
+    project: "FVC Records",
+    client: "CHUGO.inc",
+    type: "Brand Identity + Website",
+    year: "",
+    link: "https://fvc.ai.kr/",
+    tags: ["BRANDING", "WEB", "3D"],
+    mediaLink: true,
+    media: [
+      "video:resume/img/OTHERPROJECTS/fvc/fvc-desktop_opt.mp4",
+      "video:resume/img/OTHERPROJECTS/fvc/fvc-phone_opt.mp4",
+      "resume/img/OTHERPROJECTS/fvc/fvc-art-banner.webp",
+      "resume/img/OTHERPROJECTS/fvc/fvc-art-records.webp",
+      "resume/img/OTHERPROJECTS/fvc/fvc-art-covers.webp",
+      "resume/img/OTHERPROJECTS/fvc/fvc-art-goods.webp",
+      "video:resume/img/OTHERPROJECTS/fvc/fvc logo rotate_opt.mp4"
+    ]
+  },
+  {
     project: "Sleep Factory",
     hidden: true,
     client: "Self-initiated",
@@ -38,21 +56,6 @@ window.FLUXUS_WORKS = [
     tags: ["3D", "MOTION"],
     media: [
       "video:resume/img/OTHERPROJECTS/CP-04/cp-04_opt.mp4"
-    ]
-  },
-  {
-    project: "FVC Records",
-    hidden: true,
-    client: "CHUGO.inc",
-    type: "Brand Identity + Website",
-    year: "",
-    link: "https://fvc.ai.kr/",
-    tags: ["BRANDING", "WEB", "3D"],
-    mediaLink: true,
-    preview: 1,
-    media: [
-      "video:resume/img/OTHERPROJECTS/fvc/fvc-site_opt.mp4",
-      "video:resume/img/OTHERPROJECTS/fvc/fvc logo rotate_opt.mp4"
     ]
   },
   {
