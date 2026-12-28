@@ -57,6 +57,7 @@ window.FLUXUS_WORKS = [
   },
   {
     project: "CP-03",
+    hidden: true,
     type: "3D Film",
     year: "2026",
     tags: ["3D", "MOTION"],
