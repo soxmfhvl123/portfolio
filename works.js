@@ -57,14 +57,9 @@ window.FLUXUS_WORKS = [
     year: "2026",
     link: "http://whyglobalforum.com/",
     tags: ["WEB"],
+    mediaLink: true,
     media: [
-      "video:resume/img/CLAB/CLAB_WHY_Global_Forum_Website/why-site_opt.mp4",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_1_hero.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_2_about.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_3_speakers.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_4_program.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_5_partners.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_6_register.webp"
+      "video:resume/img/CLAB/CLAB_WHY_Global_Forum_Website/why-site_opt.mp4"
     ]
   },
   {
