@@ -10,6 +10,7 @@ pieces that react to it. Page <video>s are stepped frame by frame too.
 Writes OUT_DIR/00000.jpg ...; encode with ffmpeg, e.g.
   ffmpeg -framerate 60 -i OUT_DIR/%05d.jpg -vf scale=1440:-2:flags=lanczos -c:v libx264
          -preset veryslow -crf 26 -pix_fmt yuv420p -movflags +faststart name_opt.mp4
+REC_JS="..." runs once on each page after it loads (e.g. to close a popup).
 Phone view: set REC_W=390 REC_H=844 REC_MOBILE=1 REC_DPR=2 in the environment.
 Needs: Chrome, py -3.11 with websocket-client.
 """
@@ -74,6 +75,7 @@ def main():
             url, secs, dist = seg[0], float(seg[1]), float(seg[2])
             mouse = len(seg) > 3 and seg[3] == 'mouse'
             c.call('Page.navigate', url=url); time.sleep(4)
+            if os.environ.get('REC_JS'): c.js(os.environ['REC_JS']); time.sleep(1)  # e.g. close a popup
             # load lazy content along the path, then return to the top
             for y in range(0, int(dist) + 1200, 500):
                 c.js(f'scrollTo(0,{y})'); time.sleep(0.4)

@@ -19,6 +19,7 @@ window.FLUXUS_WORKS = [
     media: [
       "video:resume/img/OTHERPROJECTS/fvc/fvc-desktop_opt.mp4",
       "video:resume/img/OTHERPROJECTS/fvc/fvc-phone_opt.mp4",
+      "resume/img/OTHERPROJECTS/fvc/fvc-art-covers-003.webp",
       "resume/img/OTHERPROJECTS/fvc/fvc-art-banner.webp",
       "resume/img/OTHERPROJECTS/fvc/fvc-art-records.webp",
       "resume/img/OTHERPROJECTS/fvc/fvc-art-covers.webp",
@@ -46,7 +47,24 @@ window.FLUXUS_WORKS = [
     tags: ["WEB"],
     mediaLink: true,
     media: [
-      "video:resume/img/CLAB/CLAB_GLOBAL DESIGN LEADERSHIP/gdla-site-v6_opt.mp4"
+      "video:resume/img/CLAB/CLAB_GLOBAL DESIGN LEADERSHIP/gdla-site-v7_opt.mp4"
+    ]
+  },
+  {
+    project: "WHY Global Forum Website",
+    client: "CLAB",
+    type: "Web Design",
+    year: "2026",
+    link: "http://whyglobalforum.com/",
+    tags: ["WEB"],
+    media: [
+      "video:resume/img/CLAB/CLAB_WHY_Global_Forum_Website/why-site_opt.mp4",
+      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_1_hero.webp",
+      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_2_about.webp",
+      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_3_speakers.webp",
+      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_4_program.webp",
+      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_5_partners.webp",
+      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_6_register.webp"
     ]
   },
   {
@@ -248,22 +266,6 @@ window.FLUXUS_WORKS = [
     media: [
       "video:resume/img/OTHERPROJECTS/FURNITURE/YELLOW BOX/yellow box1_opt.mp4",
       "video:resume/img/OTHERPROJECTS/FURNITURE/YELLOW BOX/yellow box2_opt.mp4"
-    ]
-  },
-  {
-    project: "WHY Global Forum Website",
-    client: "CLAB",
-    type: "Web Design",
-    year: "2026",
-    link: "http://whyglobalforum.com/",
-    tags: ["WEB"],
-    media: [
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_1_hero.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_2_about.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_3_speakers.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_4_program.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_5_partners.webp",
-      "resume/img/CLAB/CLAB_WHY_Global_Forum_Website/WHY_web_6_register.webp"
     ]
   },
   {
