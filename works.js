@@ -9,6 +9,15 @@
 
 window.FLUXUS_WORKS = [
   {
+    project: "CP-05 · Nowhere, fast",
+    type: "3D Film",
+    year: "2026",
+    tags: ["3D", "MOTION"],
+    media: [
+      "video:resume/img/OTHERPROJECTS/CP-05/cp-05_opt.mp4"
+    ]
+  },
+  {
     project: "FVC Records",
     client: "CHUGO.inc",
     type: "Brand Identity + Website",
