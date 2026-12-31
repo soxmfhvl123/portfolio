@@ -924,6 +924,7 @@ window.FLUXUS_WORKS = [
   },
   {
     project: "VSOP CITY BOY YY Personal Branding",
+    hidden: true,
     client: "CHUGO.inc",
     type: "Branding",
     year: "2021",
