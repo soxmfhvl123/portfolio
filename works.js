@@ -69,6 +69,7 @@ window.FLUXUS_WORKS = [
       "resume/img/OTHERPROJECTS/dosan-pizza/dspc-01-pizza-box.webp",
       "resume/img/OTHERPROJECTS/dosan-pizza/dspc-02-storefront.webp",
       "resume/img/OTHERPROJECTS/dosan-pizza/dspc-01-main-wall.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-menu-board.webp",
       "resume/img/OTHERPROJECTS/dosan-pizza/dspc-03-tshirts-v2.webp",
       "resume/img/OTHERPROJECTS/dosan-pizza/dspc-04-table-paper-v2.webp",
       "resume/img/OTHERPROJECTS/dosan-pizza/dspc-05-neon.webp",
@@ -93,6 +94,24 @@ window.FLUXUS_WORKS = [
     mediaLink: true,
     media: [
       "video:resume/img/CLAB/CLAB_GLOBAL DESIGN LEADERSHIP/gdla-site-v7_opt.mp4"
+    ]
+  },
+  {
+    project: "WHY : 2027 — Humanity : Love & Excellence",
+    client: "CLAB",
+    type: "Event Identity",
+    year: "2027",
+    tags: ["BRANDING", "PRINTS"],
+    media: [
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-lightbox.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-posters.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-banners.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-auditorium.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-subway.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-hoarding.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-booklets.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-badge.webp",
+      "resume/img/CLAB/CLAB_WHY_2027/why2027-tote.webp"
     ]
   },
   {
