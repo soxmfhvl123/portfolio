@@ -9,6 +9,18 @@
 
 window.FLUXUS_WORKS = [
   {
+    project: "ODDCDJ",
+    client: "Self-initiated",
+    type: "Studio Website",
+    year: "2026",
+    link: "https://soxmfhvl123.github.io/oddcdj/",
+    tags: ["WEB", "INTERACTION"],
+    mediaLink: true,
+    media: [
+      "video:resume/img/OTHERPROJECTS/oddcdj/oddcdj-site_opt.mp4"
+    ]
+  },
+  {
     project: "CP-05 · Nowhere, fast",
     type: "3D Film",
     year: "2026",
