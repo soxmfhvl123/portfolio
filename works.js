@@ -658,6 +658,7 @@ window.FLUXUS_WORKS = [
   },
   {
     project: "Dosan Social Club — FRIENDS",
+    hidden: true,
     client: "Dosan Social Club",
     type: "Brand Identity",
     year: "",
