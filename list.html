@@ -64,9 +64,9 @@
 <canvas class="wall" id="gl" aria-label="One long folded sheet listing every Kinda Official work. Scroll or drag to move, hover a name to see the work, click to open it."></canvas>
 
 <header id="hd">
-  <a class="wordmark" href="index.html">KINDA OFFICIAL</a>
+  <a class="wordmark" href="./">KINDA OFFICIAL</a>
   <span class="meta"><span id="metaCount"></span> &mdash; <span id="clockD"></span> &mdash; <span id="clockT"></span></span>
-  <span class="view" role="group" aria-label="Works view"><a href="index.html#works">IMAGE</a><span aria-current="page">LIST</span></span>
+  <span class="view" role="group" aria-label="Works view"><a href="./#works">IMAGE</a><span aria-current="page">LIST</span></span>
 </header>
 
 <ul class="sr" id="srList"></ul>
@@ -135,7 +135,7 @@ function wrapPx(g, text, maxW) {
 
 document.getElementById("metaCount").textContent = `Selected works: ${WORKS.length} items`;
 document.getElementById("srList").innerHTML = WORKS.map((w, i) =>
-  `<li><a href="index.html#work-${i + 1}">No.${pad3(i + 1)} — ${String(w.project).replace(/</g, "&lt;")}</a></li>`).join("");
+  `<li><a href="./#work-${i + 1}">No.${pad3(i + 1)} — ${String(w.project).replace(/</g, "&lt;")}</a></li>`).join("");
 
 /* ===================================================================
    canvases
@@ -496,7 +496,7 @@ const endDrag = e => {
   vel = 0;
   const hit = hitTest(e.clientX, e.clientY);
   // mouse: one click opens; touch: the first tap prints the work, a second tap on it opens
-  if (hit && (pointerType === "mouse" || hoverWi === hit.e.wi)) { location.href = "index.html#work-" + (hit.e.wi + 1); return; }
+  if (hit && (pointerType === "mouse" || hoverWi === hit.e.wi)) { location.href = "./#work-" + (hit.e.wi + 1); return; }
   if (pointerType !== "mouse") { mouse.x = e.clientX; mouse.y = e.clientY; mouse.in = true; }
 };
 wall.addEventListener("pointerup", endDrag);
