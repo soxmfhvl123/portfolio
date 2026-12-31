@@ -14,7 +14,7 @@ window.FLUXUS_WORKS = [
     type: "Studio Website",
     year: "2026",
     link: "https://soxmfhvl123.github.io/oddcdj/",
-    tags: ["WEB", "INTERACTION"],
+    tags: ["WEB", "BRANDING", "INTERACTION"],
     mediaLink: true,
     media: [
       "video:resume/img/OTHERPROJECTS/oddcdj/oddcdj-site_opt.mp4"
