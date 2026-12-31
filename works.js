@@ -60,6 +60,28 @@ window.FLUXUS_WORKS = [
     ]
   },
   {
+    project: "Dosan Social Pizza Club",
+    client: "Dosan Social Club",
+    type: "Brand Identity",
+    year: "2026",
+    tags: ["BRANDING", "PRINTS"],
+    media: [
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-01-pizza-box.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-02-storefront.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-01-main-wall.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-04-table-paper.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-05-neon.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-06-takeaway.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-07-delivery.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-02-cherry-booth.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-03-counter-mural.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-01-the-last-slice.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-02-good-night-hunger.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-art-box.webp",
+      "resume/img/OTHERPROJECTS/dosan-pizza/dspc-art-seal.webp"
+    ]
+  },
+  {
     project: "Global Design Leadership Association",
     client: "CLAB",
     type: "Web Design",
