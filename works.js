@@ -163,7 +163,7 @@ window.FLUXUS_WORKS = [
     year: "2026",
     tags: ["3D", "MOTION"],
     media: [
-      "video:resume/img/OTHERPROJECTS/CP-02/cp-02_opt.mp4"
+      "resume/img/OTHERPROJECTS/CP-02/cp-02_still.webp"
     ]
   },
   {
